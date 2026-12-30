@@ -9,8 +9,8 @@
 <br>
 
 
-## Welcome to the Otwin project
-[![License](https://img.shields.io/badge/license-Apache--2.0-7a2ffc?style=flat-square&logo=apache&logoColor=white&labelColor=1d1d1f)](https://github.com/otwin-core/otwin/blob/main/LICENSE)
+# Welcome to the Otwin project
+
 
 </div>
 
